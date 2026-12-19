@@ -1,42 +1,42 @@
-# Hi, I'm Parv Srivastav 
+# Parv Srivastav
 
- **Integrated MBA Tech (Computer Engineering)** student at **NMIMS MPSTME, Mumbai**.
+**Integrated MBA Tech (Computer Engineering)** student at **NMIMS MPSTME, Mumbai**.
 
 I'm building a strong foundation in computer science and software development, while exploring **Artificial Intelligence and Machine Learning**. I enjoy learning by building practical projects and understanding how things work under the hood.
 
 ## About Me
 
--  Studying Computer Engineering at NMIMS MPSTME
-- 💻 Working with **Python, Java, and C**
-- 🧠 Learning more about **AI/ML, data analysis, and software engineering**
-- 🧩 Interested in problem-solving, object-oriented programming, and data structures
-- 🚀 Building projects and documenting what I learn
+- Studying Computer Engineering at NMIMS MPSTME
+- Working with Python, Java, and C
+- Learning more about AI/ML, data analysis, and software engineering
+- Interested in problem-solving, object-oriented programming, and data structures
+- Building projects and documenting what I learn
 
-## 🛠️ Technologies & Topics
+## Technologies and Topics
 
-- **Languages:** Python · Java · C
-- **Computer Science:** Object-Oriented Programming · Data Structures & Algorithms
-- **Python ecosystem:** NumPy · Pandas *(learning)*
-- **Areas of interest:** Artificial Intelligence · Machine Learning · Software Development
+- **Languages:** Python, Java, C
+- **Computer Science:** Object-Oriented Programming, Data Structures and Algorithms
+- **Python ecosystem:** NumPy, Pandas (learning)
+- **Areas of interest:** Artificial Intelligence, Machine Learning, Software Development
 
-## 📌 Projects
+## Projects
 
-| Project | Technologies | What it does |
+| Project | Technologies | Description |
 | --- | --- | --- |
 | Hospital Bed Management System | Java, OOP | Patient registration, bed allocation, discharge, and bed availability management |
 | Music Player System | C, Arrays | Add, delete, search, and display songs; navigate a playlist |
 | Library Management System | To be documented | Details and implementation to be added |
 
-*Project repositories and detailed documentation will be added as they are organised.*
+Project repositories and detailed documentation will be added as they are organised.
 
-## 🌱 Currently Focused On
+## Currently Focused On
 
 - Strengthening Python and core computer science fundamentals
-- Practising Data Structures & Algorithms
+- Practising Data Structures and Algorithms
 - Exploring machine learning and data analysis
 - Improving my software development workflow with Git and GitHub
 
-## 🤝 Connect
+## Connect
 
 - **GitHub:** [@ParvSR](https://github.com/ParvSR)
 - **Email:** parvsrivastav9@gmail.com
@@ -44,4 +44,4 @@ I'm building a strong foundation in computer science and software development, w
 
 ---
 
-⭐ Thanks for visiting my profile!
+Thanks for visiting my profile.
