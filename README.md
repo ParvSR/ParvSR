@@ -19,7 +19,9 @@ I'm building a strong foundation in computer science and software development, w
 - **Python ecosystem:** NumPy, Pandas (learning)
 - **Areas of interest:** Artificial Intelligence, Machine Learning, Software Development
 
-## Projects
+## Academic Projects
+
+Coursework and university projects demonstrating concepts learned through my degree.
 
 | Project | Technologies | Description |
 | --- | --- | --- |
@@ -28,7 +30,9 @@ I'm building a strong foundation in computer science and software development, w
 | Harmonic Distortion Analysis in Electric Power | Fourier Series, MATLAB | Analyzed harmonic distortion in electric power using Fourier series and basic MATLAB |
 | Library Management System | To be documented | Details and implementation to be added |
 
-Project repositories and detailed documentation will be added as they are organised.
+## Personal Projects
+
+Independently scoped projects focused on solving practical problems and developing more substantial software. Projects will be added here as they are designed and built.
 
 ## Currently Focused On
 
