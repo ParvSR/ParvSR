@@ -26,9 +26,9 @@ Coursework and university projects demonstrating concepts learned through my deg
 | Project | Technologies | Description |
 | --- | --- | --- |
 | Hospital Bed Management System | Java, OOP | Patient registration, bed allocation, discharge, and bed availability management |
+| Library Management System | Java, OOP | Library management system developed using object-oriented programming concepts |
 | Music Player System | C, Arrays | Add, delete, search, and display songs; navigate a playlist |
 | Harmonic Distortion Analysis in Electric Power | Fourier Series, MATLAB | Analyzed harmonic distortion in electric power using Fourier series and basic MATLAB |
-| Library Management System | To be documented | Details and implementation to be added |
 
 ## Personal Projects
 
