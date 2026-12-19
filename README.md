@@ -45,7 +45,7 @@ Independently scoped projects focused on solving practical problems and developi
 
 - **GitHub:** [@ParvSR](https://github.com/ParvSR)
 - **Email:** parvsrivastav9@gmail.com
-- **LinkedIn:** Add your LinkedIn profile URL
+- **LinkedIn:** 
 
 ---
 
