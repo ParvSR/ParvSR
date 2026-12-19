@@ -14,7 +14,7 @@ I'm building a strong foundation in computer science and software development, w
 
 ## Technologies and Topics
 
-- **Languages:** Python, Java, C
+- **Languages:** Python, Java, C, MATLAB (basic)
 - **Computer Science:** Object-Oriented Programming, Data Structures and Algorithms
 - **Python ecosystem:** NumPy, Pandas (learning)
 - **Areas of interest:** Artificial Intelligence, Machine Learning, Software Development
@@ -25,6 +25,7 @@ I'm building a strong foundation in computer science and software development, w
 | --- | --- | --- |
 | Hospital Bed Management System | Java, OOP | Patient registration, bed allocation, discharge, and bed availability management |
 | Music Player System | C, Arrays | Add, delete, search, and display songs; navigate a playlist |
+| Harmonic Distortion Analysis in Electric Power | Fourier Series, MATLAB | Analyzed harmonic distortion in electric power using Fourier series and basic MATLAB |
 | Library Management System | To be documented | Details and implementation to be added |
 
 Project repositories and detailed documentation will be added as they are organised.
