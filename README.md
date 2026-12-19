@@ -1,16 +1,47 @@
-## Hi there 👋
+# Hi, I'm Parv Srivastav 👋
 
-<!--
-**ParvSR/ParvSR** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+🎓 **Integrated MBA Tech (Computer Engineering)** student at **NMIMS MPSTME, Mumbai**.
 
-Here are some ideas to get you started:
+I'm building a strong foundation in computer science and software development, while exploring **Artificial Intelligence and Machine Learning**. I enjoy learning by building practical projects and understanding how things work under the hood.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## 👨‍💻 About Me
+
+- 🎓 Studying Computer Engineering at NMIMS MPSTME
+- 💻 Working with **Python, Java, and C**
+- 🧠 Learning more about **AI/ML, data analysis, and software engineering**
+- 🧩 Interested in problem-solving, object-oriented programming, and data structures
+- 🚀 Building projects and documenting what I learn
+
+## 🛠️ Technologies & Topics
+
+- **Languages:** Python · Java · C
+- **Computer Science:** Object-Oriented Programming · Data Structures & Algorithms
+- **Python ecosystem:** NumPy · Pandas *(learning)*
+- **Areas of interest:** Artificial Intelligence · Machine Learning · Software Development
+
+## 📌 Projects
+
+| Project | Technologies | What it does |
+| --- | --- | --- |
+| Hospital Bed Management System | Java, OOP | Patient registration, bed allocation, discharge, and bed availability management |
+| Music Player System | C, Arrays | Add, delete, search, and display songs; navigate a playlist |
+| Library Management System | To be documented | Details and implementation to be added |
+
+*Project repositories and detailed documentation will be added as they are organised.*
+
+## 🌱 Currently Focused On
+
+- Strengthening Python and core computer science fundamentals
+- Practising Data Structures & Algorithms
+- Exploring machine learning and data analysis
+- Improving my software development workflow with Git and GitHub
+
+## 🤝 Connect
+
+- **GitHub:** [@ParvSR](https://github.com/ParvSR)
+- **Email:** parvsrivastav9@gmail.com
+- **LinkedIn:** Add your LinkedIn profile URL
+
+---
+
+⭐ Thanks for visiting my profile!
