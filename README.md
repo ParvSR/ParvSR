@@ -1,12 +1,12 @@
-# Hi, I'm Parv Srivastav 👋
+# Hi, I'm Parv Srivastav 
 
-🎓 **Integrated MBA Tech (Computer Engineering)** student at **NMIMS MPSTME, Mumbai**.
+ **Integrated MBA Tech (Computer Engineering)** student at **NMIMS MPSTME, Mumbai**.
 
 I'm building a strong foundation in computer science and software development, while exploring **Artificial Intelligence and Machine Learning**. I enjoy learning by building practical projects and understanding how things work under the hood.
 
-## 👨‍💻 About Me
+## About Me
 
-- 🎓 Studying Computer Engineering at NMIMS MPSTME
+-  Studying Computer Engineering at NMIMS MPSTME
 - 💻 Working with **Python, Java, and C**
 - 🧠 Learning more about **AI/ML, data analysis, and software engineering**
 - 🧩 Interested in problem-solving, object-oriented programming, and data structures
